@@ -1,0 +1,63 @@
+{
+  "source": "https://dingdang.asia/kefu-kaohe-sucha.html",
+  "updated": "2026-12-03",
+  "note": "以各平台官方最新公告为准",
+  "platforms": [
+    {
+      "platform": "淘宝/天猫（千牛）",
+      "replyRate": "旺旺 3 分钟响应率（达标线以后台为准）",
+      "responseTime": "3 分钟响应率 + 平均响应时长",
+      "window": "售前咨询时段为主",
+      "consequence": "进服务分，影响活动资格、流量与搜索排序"
+    },
+    {
+      "platform": "京东（咚咚/京麦）",
+      "replyRate": "应答率",
+      "responseTime": "30 秒首响口径",
+      "window": "考核时段以后台为准",
+      "consequence": "超时回复影响店铺服务分"
+    },
+    {
+      "platform": "拼多多",
+      "replyRate": "5 分钟回复率 + 3 分钟人工回复率（常见 80%、95% 两档，以后台为准）",
+      "responseTime": "5 分钟内不回复计一次超时",
+      "window": "8:00-23:00 考核窗口（以当期公告为准）",
+      "consequence": "影响店铺指标与活动资格"
+    },
+    {
+      "platform": "抖音小店（飞鸽）",
+      "replyRate": "进体验分「服务态度」维度",
+      "responseTime": "3 分钟平均响应（飞鸽口径）",
+      "window": "直播期间咨询也在统计范围",
+      "consequence": "拉低店铺体验分"
+    },
+    {
+      "platform": "快手小店",
+      "replyRate": "回复率",
+      "responseTime": "首响时长",
+      "window": "全时段（直播带货咨询计入）",
+      "consequence": "影响服务分"
+    },
+    {
+      "platform": "闲鱼",
+      "replyRate": "素材口径未见公开考核线，以平台官方最新规则为准",
+      "responseTime": "以平台官方最新规则为准",
+      "window": "以平台官方最新规则为准",
+      "consequence": "接待慢主要影响成交"
+    },
+    {
+      "platform": "微信小店",
+      "replyRate": "3 分钟回复率（3 分钟达标口径）",
+      "responseTime": "3 分钟回复率 + 平均响应时长",
+      "window": "以后台为准",
+      "consequence": "相对宽松，但无人接待订单会跑"
+    },
+    {
+      "platform": "小红书（千帆）",
+      "replyRate": "私信回复率（达标线以千帆后台为准）",
+      "responseTime": "以后台考核口径为准",
+      "window": "指标在千帆工作台可查",
+      "consequence": "影响服务分"
+    }
+  ]
+}

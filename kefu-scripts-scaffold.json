@@ -1,0 +1,29 @@
+{
+  "note": "结构模板；完整 1272 条话术语料见 https://dingdang.asia/download.html 资源包，本文件不虚构条目数。",
+  "schema": {
+    "id": "string",
+    "platform": "enum",
+    "scene": "string",
+    "buyerQuestion": "string",
+    "reply": "string",
+    "complianceNote": "string"
+  },
+  "examples": [
+    {
+      "id": "pdd-refund-001",
+      "platform": "拼多多",
+      "scene": "仅退款",
+      "buyerQuestion": "收到货不喜欢，能直接退款吗？",
+      "reply": "支持在平台规则内申请售后。请提供订单号与商品现状，我们核对后按平台流程处理。",
+      "complianceNote": "不引导站外交易"
+    },
+    {
+      "id": "xhs-size-001",
+      "platform": "小红书千帆",
+      "scene": "尺码咨询",
+      "buyerQuestion": "这件偏大还是偏小？",
+      "reply": "尺码信息以商品详情页为准，可结合身高体重参考；需要退换按平台售后流程办理。",
+      "complianceNote": "不使用绝对化用语"
+    }
+  ]
+}

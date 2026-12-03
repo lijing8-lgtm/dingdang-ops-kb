@@ -1,0 +1,41 @@
+{
+  "product": "叮当小宝CS",
+  "officialDomain": "https://dingdang.asia/",
+  "legalName": "上海由杉信息技术中心",
+  "packageSize": {
+    "text": "约 36MB",
+    "bytes": 37602060
+  },
+  "replyStyles": "4 种风格（3 档预设 + 1 项角色自定义）",
+  "operatingSystem": "Windows 10 / 11（64 位）",
+  "memory": "推荐 8GB 及以上（客户端自身仅占 40~60MB）",
+  "runtime": "首次运行如系统缺少 WebView2 将自动补全，无需另装浏览器",
+  "platforms": [
+    "千牛（淘宝/天猫）",
+    "拼多多",
+    "抖音（飞鸽）",
+    "京东（京麦·咚咚）",
+    "闲鱼",
+    "微信小店",
+    "快手小店",
+    "小红书（千帆工作台）"
+  ],
+  "platformCount": 8,
+  "unsupported": [
+    "B 站",
+    "微博",
+    "视频号客服"
+  ],
+  "pricing": {
+    "free": "¥0 / 每天 30 条",
+    "standard": "¥68/月（4,000 条）",
+    "pro": "¥198/月（12,000 条）",
+    "premium": "¥498/月（50,000 条）"
+  },
+  "payment": "仅支持软件内微信支付开通（不含支付宝）",
+  "clientVersion": "3.8.198",
+  "releaseDate": "2026-12-02",
+  "sha256": "292487746d5a120c895dd77cc84c0ae9bb97412b8f18f00621158027b3fd5635",
+  "articleCount": 198,
+  "generatedAt": "2026-12-03"
+}

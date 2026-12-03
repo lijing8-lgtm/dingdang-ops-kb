@@ -1,0 +1,643 @@
+{
+  "source": "https://dingdang.asia/tool-weijinci-jiance.html",
+  "updated": "2026-12-03",
+  "count": 106,
+  "words": [
+    {
+      "word": "国家级",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "高标准"
+    },
+    {
+      "word": "世界级",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "高品质"
+    },
+    {
+      "word": "最高级",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "高规格"
+    },
+    {
+      "word": "最佳",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "优选"
+    },
+    {
+      "word": "第一",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "前列"
+    },
+    {
+      "word": "唯一",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "少有"
+    },
+    {
+      "word": "首个",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "创新"
+    },
+    {
+      "word": "首选",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "热门之选"
+    },
+    {
+      "word": "顶级",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "旗舰级"
+    },
+    {
+      "word": "顶尖",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "出色"
+    },
+    {
+      "word": "极致",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "出色"
+    },
+    {
+      "word": "极品",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "精品"
+    },
+    {
+      "word": "绝无仅有",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "难得一见"
+    },
+    {
+      "word": "史无前例",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "重磅升级"
+    },
+    {
+      "word": "全网首发",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "新品上架"
+    },
+    {
+      "word": "全网第一",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "店铺人气款"
+    },
+    {
+      "word": "全网最低",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "诚意特惠"
+    },
+    {
+      "word": "销量第一",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "店内热销"
+    },
+    {
+      "word": "全网销冠",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "店铺爆款"
+    },
+    {
+      "word": "销冠",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "热销款"
+    },
+    {
+      "word": "冠军",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "实力款"
+    },
+    {
+      "word": "第一品牌",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "口碑品牌"
+    },
+    {
+      "word": "最便宜",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "高性价比"
+    },
+    {
+      "word": "最划算",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "超值划算"
+    },
+    {
+      "word": "最低价",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "惊喜价"
+    },
+    {
+      "word": "最好用",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "超顺手"
+    },
+    {
+      "word": "最有效",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "表现显著"
+    },
+    {
+      "word": "最安全",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "安心可靠"
+    },
+    {
+      "word": "最先进",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "新一代"
+    },
+    {
+      "word": "最新科技",
+      "level": "high",
+      "category": "广告法极限词",
+      "suggestion": "创新工艺"
+    },
+    {
+      "word": "100%",
+      "level": "high",
+      "category": "绝对化量化词",
+      "suggestion": "高比例"
+    },
+    {
+      "word": "百分百",
+      "level": "high",
+      "category": "绝对化量化词",
+      "suggestion": "多方位"
+    },
+    {
+      "word": "零风险",
+      "level": "high",
+      "category": "绝对化量化词",
+      "suggestion": "售后有保障"
+    },
+    {
+      "word": "零刺激",
+      "level": "high",
+      "category": "绝对化量化词",
+      "suggestion": "温和亲肤"
+    },
+    {
+      "word": "零添加",
+      "level": "high",
+      "category": "绝对化量化词",
+      "suggestion": "配方精简"
+    },
+    {
+      "word": "永久",
+      "level": "high",
+      "category": "绝对化用语",
+      "suggestion": "长效持久"
+    },
+    {
+      "word": "万能",
+      "level": "high",
+      "category": "绝对化用语",
+      "suggestion": "多场景适用"
+    },
+    {
+      "word": "独家配方",
+      "level": "high",
+      "category": "绝对化用语",
+      "suggestion": "自研配方"
+    },
+    {
+      "word": "特供",
+      "level": "high",
+      "category": "涉政涉专供红线",
+      "suggestion": "定制甄选"
+    },
+    {
+      "word": "专供",
+      "level": "high",
+      "category": "涉政涉专供红线",
+      "suggestion": "渠道严选"
+    },
+    {
+      "word": "加微信",
+      "level": "high",
+      "category": "站外导流红线",
+      "suggestion": "在平台客服窗口留言"
+    },
+    {
+      "word": "加微",
+      "level": "high",
+      "category": "站外导流红线",
+      "suggestion": "联系本店在线客服"
+    },
+    {
+      "word": "微信号",
+      "level": "high",
+      "category": "站外导流红线",
+      "suggestion": "平台订单号"
+    },
+    {
+      "word": "微信",
+      "level": "high",
+      "category": "站外导流敏感词",
+      "suggestion": "在线客服窗口"
+    },
+    {
+      "word": "V信",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "平台私信"
+    },
+    {
+      "word": "v信",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "平台私信"
+    },
+    {
+      "word": "威信",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "平台客服"
+    },
+    {
+      "word": "薇信",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "平台客服"
+    },
+    {
+      "word": "绿泡泡",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "客服对话框"
+    },
+    {
+      "word": "加V",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "点客服头像咨询"
+    },
+    {
+      "word": "加v",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "点客服头像咨询"
+    },
+    {
+      "word": "+V",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "联系在线客服"
+    },
+    {
+      "word": "+v",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "联系在线客服"
+    },
+    {
+      "word": "wx号",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "客服会话"
+    },
+    {
+      "word": "VX",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "在线客服"
+    },
+    {
+      "word": "vx",
+      "level": "high",
+      "category": "站外导流暗号",
+      "suggestion": "在线客服"
+    },
+    {
+      "word": "二维码",
+      "level": "high",
+      "category": "站外导流红线",
+      "suggestion": "店铺主页入口"
+    },
+    {
+      "word": "公众号",
+      "level": "high",
+      "category": "站外导流敏感词",
+      "suggestion": "店铺会员中心"
+    },
+    {
+      "word": "私域",
+      "level": "high",
+      "category": "站外导流敏感词",
+      "suggestion": "老客粉丝群"
+    },
+    {
+      "word": "根治",
+      "level": "med",
+      "category": "医疗功效违禁词",
+      "suggestion": "帮助调理改善"
+    },
+    {
+      "word": "治愈",
+      "level": "med",
+      "category": "医疗功效违禁词",
+      "suggestion": "舒缓修护"
+    },
+    {
+      "word": "药到病除",
+      "level": "med",
+      "category": "医疗功效违禁词",
+      "suggestion": "温和呵护"
+    },
+    {
+      "word": "包治",
+      "level": "med",
+      "category": "医疗功效违禁词",
+      "suggestion": "针对性护理"
+    },
+    {
+      "word": "永不反弹",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "科学维持稳定状态"
+    },
+    {
+      "word": "立竿见影",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "坚持使用可见变化"
+    },
+    {
+      "word": "三天见效",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "周期护理体验感佳"
+    },
+    {
+      "word": "当场见效",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "即时肤感水润"
+    },
+    {
+      "word": "一洗白",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "焕亮肌肤光泽"
+    },
+    {
+      "word": "秒瘦",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "视觉显瘦穿搭/轻盈体态"
+    },
+    {
+      "word": "暴瘦",
+      "level": "med",
+      "category": "虚假功效断言",
+      "suggestion": "管理身材曲线"
+    },
+    {
+      "word": "排毒",
+      "level": "med",
+      "category": "医疗超范围宣传",
+      "suggestion": "净澈清洁"
+    },
+    {
+      "word": "消炎",
+      "level": "med",
+      "category": "医疗超范围宣传",
+      "suggestion": "舒缓泛红不适"
+    },
+    {
+      "word": "杀菌",
+      "level": "med",
+      "category": "医疗超范围宣传",
+      "suggestion": "抑菌清洁"
+    },
+    {
+      "word": "抗癌",
+      "level": "med",
+      "category": "医疗红线违禁词",
+      "suggestion": "健康养生状态"
+    },
+    {
+      "word": "防脱发",
+      "level": "med",
+      "category": "特妆资质雷区",
+      "suggestion": "强韧发根减少断发"
+    },
+    {
+      "word": "生发",
+      "level": "med",
+      "category": "医疗功效违禁词",
+      "suggestion": "丰盈蓬松发丝"
+    },
+    {
+      "word": "无副作用",
+      "level": "med",
+      "category": "绝对化安全断言",
+      "suggestion": "成分温和安心"
+    },
+    {
+      "word": "绝对不会过敏",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "温和配方，敏感肌建议耳后测试"
+    },
+    {
+      "word": "假一赔十",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "品牌正品保障，支持官方验货"
+    },
+    {
+      "word": "假一赔万",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "正品保障，假一按平台规则赔付"
+    },
+    {
+      "word": "无效退款",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "支持7天无理由退换（未拆封影响二次销售除外）"
+    },
+    {
+      "word": "包退",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "支持7天无理由退换并享运费险"
+    },
+    {
+      "word": "包赔",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "破损补寄或按平台售后流程处理"
+    },
+    {
+      "word": "肯定能退",
+      "level": "med",
+      "category": "客服过度承诺",
+      "suggestion": "符合平台退换条件均可正常办理"
+    },
+    {
+      "word": "绝对正品",
+      "level": "med",
+      "category": "客服绝对化承诺",
+      "suggestion": "官方授权正品保障"
+    },
+    {
+      "word": "稳赚",
+      "level": "med",
+      "category": "收益承诺违禁词",
+      "suggestion": "低门槛起步"
+    },
+    {
+      "word": "躺赚",
+      "level": "med",
+      "category": "收益承诺违禁词",
+      "suggestion": "省心提效"
+    },
+    {
+      "word": "好评返现",
+      "level": "low",
+      "category": "评价诱导违规词",
+      "suggestion": "欢迎晒出真实使用体验"
+    },
+    {
+      "word": "五星返现",
+      "level": "low",
+      "category": "评价诱导违规词",
+      "suggestion": "感谢客观评价支持"
+    },
+    {
+      "word": "晒图红包",
+      "level": "low",
+      "category": "评价诱导违规词",
+      "suggestion": "买家秀精选互动"
+    },
+    {
+      "word": "闭眼入",
+      "level": "low",
+      "category": "小红书/抖音限流词",
+      "suggestion": "实测很值得入手"
+    },
+    {
+      "word": "必买",
+      "level": "low",
+      "category": "小红书/抖音限流词",
+      "suggestion": "个人年度高频自用"
+    },
+    {
+      "word": "买它",
+      "level": "low",
+      "category": "直播/种草硬广限流词",
+      "suggestion": "可以重点看看这款"
+    },
+    {
+      "word": "冲鸭",
+      "level": "low",
+      "category": "种草营销限流词",
+      "suggestion": "感兴趣可以试试"
+    },
+    {
+      "word": "平替天花板",
+      "level": "low",
+      "category": "夸大限流词",
+      "suggestion": "高性价比替代方案"
+    },
+    {
+      "word": "天花板",
+      "level": "low",
+      "category": "夸大限流词",
+      "suggestion": "高水准代表"
+    },
+    {
+      "word": "薅羊毛",
+      "level": "low",
+      "category": "低俗营销限流词",
+      "suggestion": "近期活动福利"
+    },
+    {
+      "word": "白嫖",
+      "level": "low",
+      "category": "低俗营销限流词",
+      "suggestion": "免费申领体验"
+    },
+    {
+      "word": "白菜价",
+      "level": "low",
+      "category": "低俗价格诱导词",
+      "suggestion": "日常亲民价"
+    },
+    {
+      "word": "骨折价",
+      "level": "low",
+      "category": "夸大价格诱导词",
+      "suggestion": "换季大促折扣"
+    },
+    {
+      "word": "跳楼价",
+      "level": "low",
+      "category": "低俗价格诱导词",
+      "suggestion": "清仓特惠价"
+    },
+    {
+      "word": "清仓血亏",
+      "level": "low",
+      "category": "虚假价格诱导词",
+      "suggestion": "季末清仓让利"
+    },
+    {
+      "word": "原单",
+      "level": "low",
+      "category": "涉假侵权敏感词",
+      "suggestion": "自主设计同源面料"
+    },
+    {
+      "word": "尾单",
+      "level": "low",
+      "category": "涉假侵权敏感词",
+      "suggestion": "工厂直发批次"
+    },
+    {
+      "word": "高仿",
+      "level": "low",
+      "category": "涉假红线词",
+      "suggestion": "原创设计款"
+    },
+    {
+      "word": "秒杀全网",
+      "level": "low",
+      "category": "拉踩夸大词",
+      "suggestion": "同价位表现突出"
+    }
+  ]
+}
